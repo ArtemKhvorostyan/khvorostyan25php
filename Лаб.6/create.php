@@ -1,0 +1,37 @@
+<?php
+if ($_SERVER['REQUEST_METHOD'] === 'POST') {
+    echo "<pre>";
+    var_dump($_POST);
+    echo "</pre>";
+}
+?>
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <form action="create.php" method="GET">
+        <label for="title">Назва завдання:</label><br>
+        <input type="text" id="title" name="title" required>
+        <br><br>
+
+        <label for="description">Опис завдання:</label><br>
+        <textarea id="description" name="description" required></textarea>
+        <br><br>
+
+        <label for="priority">Пріоритет:</label><br>
+        <select id="priority" name="priority">
+            <option value="Low">Low</option>
+            <option value="Medium">Medium</option>
+            <option value="High">High</option>
+        </select>
+        <br><br>
+        
+        <button type="submit">Зберегти</button>
+        <a href="index.php">Повернутись до списку</a>
+</body>
+</html>
